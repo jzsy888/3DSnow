@@ -1,0 +1,6 @@
+D:\work\3dSnow\3dSnow\Temp\bin\Debug\Assembly-CSharp.dll
+D:\work\3dSnow\3dSnow\Temp\bin\Debug\Assembly-CSharp.pdb
+D:\work\3dSnow\3dSnow\obj\Debug\Assembly-CSharp.csproj.AssemblyReference.cache
+D:\work\3dSnow\3dSnow\obj\Debug\Assembly-CSharp.csproj.CoreCompileInputs.cache
+D:\work\3dSnow\3dSnow\obj\Debug\Assembly-CSharp.dll
+D:\work\3dSnow\3dSnow\obj\Debug\Assembly-CSharp.pdb

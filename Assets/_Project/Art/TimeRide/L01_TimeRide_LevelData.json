@@ -1,0 +1,402 @@
+{
+ "level": "L01 Time Ride",
+ "units": "meters",
+ "length_m": 2035.0,
+ "vertical_drop_m": 369.10197558977177,
+ "zones": [
+  {
+   "key": "80s",
+   "title": "1980s - 8-Bit Arcade",
+   "s_start": 70.0,
+   "s_end": 519.0,
+   "allowed_tricks": [
+    "Ollie",
+    "Method Air",
+    "Indy Grab",
+    "Mute Grab",
+    "Stalefish",
+    "Nose Grab",
+    "Tail Grab",
+    "Frontside 180",
+    "Backside 360",
+    "Handplant"
+   ],
+   "pickup": "Pickup_Cartridge_80s"
+  },
+  {
+   "key": "90s",
+   "title": "1990s - 16-Bit & Polygons",
+   "s_start": 520.0,
+   "s_end": 1039.0,
+   "allowed_tricks": [
+    "Japan Air",
+    "Crail Grab",
+    "Roast Beef",
+    "Frontside 540",
+    "Backside 720",
+    "McTwist",
+    "Haakon Flip",
+    "Rodeo",
+    "Misty Flip",
+    "Tweaked Method"
+   ],
+   "pickup": "Pickup_Cartridge_90s"
+  },
+  {
+   "key": "00s",
+   "title": "2000s - Y2K Chrome",
+   "s_start": 1040.0,
+   "s_end": 1519.0,
+   "allowed_tricks": [
+    "50-50 Grind",
+    "Boardslide",
+    "Lipslide",
+    "Tailpress",
+    "Nose Press",
+    "Frontside 900",
+    "Cab 1080",
+    "Cork 720",
+    "Backflip",
+    "Switch Backside 540"
+   ],
+   "pickup": "Pickup_Cartridge_00s"
+  },
+  {
+   "key": "10s",
+   "title": "2010s - HD & Mobile",
+   "s_start": 1520.0,
+   "s_end": 1934.0,
+   "allowed_tricks": [
+    "Double Cork 1080",
+    "Double Cork 1260",
+    "Triple Cork 1440",
+    "Switch Backside 1620",
+    "Frontside Double Rodeo",
+    "Butter 540",
+    "Nose Butter 360",
+    "Backside 1800"
+   ],
+   "pickup": "Pickup_Cartridge_10s"
+  }
+ ],
+ "features": [
+  {
+   "zone": "Start",
+   "type": "straight",
+   "s_start": 0.0,
+   "length": 70,
+   "slope_deg": 3,
+   "turn_deg": 0
+  },
+  {
+   "zone": "80s",
+   "type": "straight",
+   "s_start": 70.0,
+   "length": 40,
+   "slope_deg": 11,
+   "turn_deg": 0
+  },
+  {
+   "zone": "80s",
+   "type": "banked_curve",
+   "s_start": 110.0,
+   "length": 100,
+   "slope_deg": 12,
+   "turn_deg": 55
+  },
+  {
+   "zone": "80s",
+   "type": "banked_curve",
+   "s_start": 210.0,
+   "length": 120,
+   "slope_deg": 13,
+   "turn_deg": -95
+  },
+  {
+   "zone": "80s",
+   "type": "banked_curve",
+   "s_start": 330.0,
+   "length": 80,
+   "slope_deg": 12,
+   "turn_deg": 40
+  },
+  {
+   "zone": "80s",
+   "type": "straight",
+   "s_start": 410.0,
+   "length": 60,
+   "slope_deg": 7,
+   "turn_deg": 0
+  },
+  {
+   "zone": "80s",
+   "type": "straight",
+   "s_start": 470.0,
+   "length": 50,
+   "slope_deg": 20,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "straight",
+   "s_start": 520.0,
+   "length": 40,
+   "slope_deg": 9,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "half_pipe",
+   "s_start": 560.0,
+   "length": 170,
+   "slope_deg": 14,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "straight",
+   "s_start": 730.0,
+   "length": 50,
+   "slope_deg": 5,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "loop",
+   "s_start": 780.0,
+   "length": 130,
+   "slope_deg": 5,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "straight",
+   "s_start": 910.0,
+   "length": 40,
+   "slope_deg": 10,
+   "turn_deg": 0
+  },
+  {
+   "zone": "90s",
+   "type": "banked_curve",
+   "s_start": 950.0,
+   "length": 90,
+   "slope_deg": 12,
+   "turn_deg": -50
+  },
+  {
+   "zone": "00s",
+   "type": "straight",
+   "s_start": 1040.0,
+   "length": 40,
+   "slope_deg": 10,
+   "turn_deg": 0
+  },
+  {
+   "zone": "00s",
+   "type": "rail_park",
+   "s_start": 1080.0,
+   "length": 170,
+   "slope_deg": 11,
+   "turn_deg": 0
+  },
+  {
+   "zone": "00s",
+   "type": "banked_curve",
+   "s_start": 1250.0,
+   "length": 80,
+   "slope_deg": 12,
+   "turn_deg": 60
+  },
+  {
+   "zone": "00s",
+   "type": "straight",
+   "s_start": 1330.0,
+   "length": 30,
+   "slope_deg": 6,
+   "turn_deg": 0
+  },
+  {
+   "zone": "00s",
+   "type": "barrel_roll_tube",
+   "s_start": 1360.0,
+   "length": 120,
+   "slope_deg": 7,
+   "turn_deg": 0
+  },
+  {
+   "zone": "00s",
+   "type": "straight",
+   "s_start": 1480.0,
+   "length": 40,
+   "slope_deg": 11,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "banked_curve",
+   "s_start": 1520.0,
+   "length": 80,
+   "slope_deg": 12,
+   "turn_deg": -45
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1600.0,
+   "length": 40,
+   "slope_deg": 7,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1640.0,
+   "length": 40,
+   "slope_deg": 22,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1680.0,
+   "length": 40,
+   "slope_deg": 7,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1720.0,
+   "length": 45,
+   "slope_deg": 24,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "banked_curve",
+   "s_start": 1765.0,
+   "length": 70,
+   "slope_deg": 12,
+   "turn_deg": 40
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1835.0,
+   "length": 45,
+   "slope_deg": 6,
+   "turn_deg": 0
+  },
+  {
+   "zone": "10s",
+   "type": "straight",
+   "s_start": 1880.0,
+   "length": 55,
+   "slope_deg": 24,
+   "turn_deg": 0
+  },
+  {
+   "zone": "Finish",
+   "type": "straight",
+   "s_start": 1935.0,
+   "length": 100,
+   "slope_deg": 2,
+   "turn_deg": 0
+  }
+ ],
+ "kickers": [
+  {
+   "name": "80s",
+   "s": 459.0,
+   "lip_height": 1.4,
+   "length": 8,
+   "width": 10
+  },
+  {
+   "name": "10s_M",
+   "s": 1628.0,
+   "lip_height": 1.8,
+   "length": 9,
+   "width": 11
+  },
+  {
+   "name": "10s_L",
+   "s": 1706.0,
+   "lip_height": 2.4,
+   "length": 11,
+   "width": 12
+  },
+  {
+   "name": "10s_Finale",
+   "s": 1864.0,
+   "lip_height": 3.0,
+   "length": 13,
+   "width": 14
+  }
+ ],
+ "rails": [
+  {
+   "name": "Rail_Flat_L",
+   "s0": 1095.0,
+   "s1": 1140.0,
+   "u": -9.9,
+   "type": "round"
+  },
+  {
+   "name": "Rail_DownKink_R",
+   "s0": 1105.0,
+   "s1": 1165.0,
+   "u": 9.9,
+   "type": "round"
+  },
+  {
+   "name": "Rail_Rainbow_C",
+   "s0": 1155.0,
+   "s1": 1190.0,
+   "u": 0.0,
+   "type": "round"
+  },
+  {
+   "name": "Box_Ledge_L",
+   "s0": 1175.0,
+   "s1": 1220.0,
+   "u": -9.0,
+   "type": "Graffiti_A"
+  },
+  {
+   "name": "Rail_Long_R",
+   "s0": 1190.0,
+   "s1": 1240.0,
+   "u": 9.0,
+   "type": "round"
+  }
+ ],
+ "triggers": [
+  {
+   "name": "Trigger_Start",
+   "s": 8.0
+  },
+  {
+   "name": "Trigger_Zone_80s",
+   "s": 76.0
+  },
+  {
+   "name": "Trigger_Zone_90s",
+   "s": 550.0
+  },
+  {
+   "name": "Trigger_Zone_00s",
+   "s": 1046.0
+  },
+  {
+   "name": "Trigger_Zone_10s",
+   "s": 1526.0
+  },
+  {
+   "name": "Trigger_Finish",
+   "s": 1947.0
+  }
+ ],
+ "snow_depth": "Track_Surface vertex colour R: 0.1 packed centre ... 1.0 deep powder edge. Spray = turnStrength * speed * snowDepth (GDD cross-section)."
+}
